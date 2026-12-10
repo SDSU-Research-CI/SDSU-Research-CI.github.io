@@ -11,8 +11,8 @@
 
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
 	"forwardPorts": [4000, 35729],
-    "appPort": ["4000:4000", "35729:35729"]
-    "postStartCommand": "bundle install && bundle update && bundle exec jekyll serve --host 0.0.0.0 --livereload"
+    "appPort": ["4000:4000", "35729:35729"],
+    "postStartCommand": "bundle install && bundle update && bundle exec jekyll serve --host 0.0.0.0 --livereload",
 
 	// Uncomment the next line to run commands after the container is created - for example installing curl.
 	// "postCreateCommand": "apt-get update && apt-get install -y curl",
