@@ -65,3 +65,23 @@ Windows users are encouraged to install [Windows Subsystem for Linux (WSL)](http
 
    ![Verify CLI authentication](/images/coder/install-cli-10.png)
 
+1. Configure your local SSH client to connect to Coder workspaces. To preview changes to your SSH configuration first, run:
+
+   ```sh
+   coder config-ssh --dry-run
+   ```
+
+1. Apply the configuration and follow any confirmation prompts:
+
+   ```sh
+   coder config-ssh
+   ```
+
+   This adds Coder workspace host configuration to `~/.ssh/config` by default. If you use WSL, run these commands in your Linux distribution to configure its SSH client. You can then connect to a workspace using a standard SSH client, for example:
+
+   ```sh
+   ssh my-first-workspace.coder
+   ```
+
+   Replace `my-first-workspace` with your workspace name. A stopped workspace starts automatically when you connect unless autostart has been disabled.
+

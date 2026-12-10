@@ -2,7 +2,7 @@
 layout: default
 title: SSH Keys
 parent: Coder
-nav_order: 8
+nav_order: 9
 description: ""
 permalink: /coder/ssh-keys
 ---
