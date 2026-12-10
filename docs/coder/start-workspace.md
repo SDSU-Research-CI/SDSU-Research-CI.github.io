@@ -2,7 +2,7 @@
 layout: default
 title: Starting a Workspace
 parent: Coder
-nav_order: 3
+nav_order: 4
 description: ""
 permalink: /coder/start-workspace
 ---

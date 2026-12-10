@@ -2,7 +2,7 @@
 layout: default
 title: Deleting a Workspace
 parent: Coder
-nav_order: 5
+nav_order: 6
 description: ""
 permalink: /coder/delete-workspace
 ---

@@ -2,7 +2,7 @@
 layout: default
 title: Accessing Coder Documentation
 parent: Coder
-nav_order: 8
+nav_order: 9
 description: ""
 permalink: /coder/access-docs
 ---
