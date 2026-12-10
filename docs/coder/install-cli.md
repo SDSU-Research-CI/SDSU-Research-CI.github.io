@@ -11,7 +11,7 @@ permalink: /coder/install-cli
 
 This guide uses a Unix shell to install the Coder command-line interface and connect it to SDSU Coder. macOS and Linux users can follow the commands in their terminal; the screenshots show macOS.
 
-Windows users are encouraged to install [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/windows/wsl/install) and a compatible Linux distribution such as Ubuntu. Once installed, open the Linux distribution's terminal and follow the steps below.
+Windows users are encouraged to install [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/windows/wsl/install){:target="_blank" rel="noopener noreferrer"} and a compatible Linux distribution such as Ubuntu. Once installed, open the Linux distribution's terminal and follow the steps below.
 
 1. Open your account menu and select **Install CLI**.
 

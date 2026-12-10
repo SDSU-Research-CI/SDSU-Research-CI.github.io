@@ -9,7 +9,7 @@ permalink: /coder/sign-in
 
 # Signing In
 
-Sign in to [SDSU Coder](https://sdsu-coder.nrp-nautilus.io/) with your SDSUid.
+Sign in to [SDSU Coder](https://sdsu-coder.nrp-nautilus.io/){:target="_blank" rel="noopener noreferrer"} with your SDSUid.
 
 1. Open Coder and select **OpenID Connect**.
 

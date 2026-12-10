@@ -11,7 +11,7 @@ permalink: /coder/coder-access
 
 Request access to SDSU Coder using the Research Cyberinfrastructure Consultation Form.
 
-1. If you are not already signed in, sign in to [ServiceNow](https://servicenow.sdsu.edu/) with your SDSUid. Then open the [Research Cyberinfrastructure Consultation Form](https://sdsu.service-now.com/sp?id=sc_cat_item&sys_id=029639611bb825505764fd1b1e4bcb3a&sysparm_category=29ac153fdbbf4c9024094672399619e9).
+1. If you are not already signed in, sign in to [ServiceNow](https://servicenow.sdsu.edu/){:target="_blank" rel="noopener noreferrer"} with your SDSUid. Then open the [Research Cyberinfrastructure Consultation Form](https://sdsu.service-now.com/sp?id=sc_cat_item&sys_id=029639611bb825505764fd1b1e4bcb3a&sysparm_category=29ac153fdbbf4c9024094672399619e9){:target="_blank" rel="noopener noreferrer"}.
 
    ![Research Cyberinfrastructure Consultation Form](/images/coder/coder-access-1.png)
 
