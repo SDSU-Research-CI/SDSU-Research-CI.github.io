@@ -12,7 +12,11 @@ permalink: /instructionalcluster/instructors/reportingissues
 First and last name, SDSUid (i.e. aztec@sdsu.edu), and ask the student to take the screenshot and/or copy and paste the event log details
 --->
 # ServiceNow Requests
-To submit a ServiceNow request for issues related to VERNE, please follow the link to SDSU's <a href="https://sdsu.service-now.com/sp" target="_blank">ServiceNow portal</a>, click on **Report a Problem**, and provide a detailed description that includes the keyword *VERNE* within the description field.<br><br>
+To submit a ServiceNow request for issues related to VERNE, please follow the link to SDSU's <a href="https://sdsu.service-now.com/sp" target="_blank">ServiceNow portal</a>, click on **Report a Problem**, and provide a detailed description that includes one of the following keywords within the description field.<br><br>
+- *Instructional Cluster*
+- *VERNE*
+- jupyterhub.sdsu.edu
+<br><br>
 
 Always provide a relevant screenshot of the issue when possible ([example](#screenshot-ex)).<br><br>
 
